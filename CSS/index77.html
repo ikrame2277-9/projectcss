@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3ede3">
+<meta name="description" content="Memory’s : deux villes, deux parfums, une histoire. Tanger pour elle, Rabat pour lui.">
+<title>Memory’s | Deux villes, deux parfums, une histoire</title>
+<style>
+:root{--ink:#2b2218;--muted:#6f604f;--cream:#f5f0e8;--sand:#e9dfcf;--gold:#8b6532;--line:#d7c6ad}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--cream);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,.brand{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(46px,6vw,90px);line-height:1.02;letter-spacing:-2px;margin-bottom:28px}
+h2{font-size:clamp(34px,4.4vw,56px);line-height:1.12;margin-bottom:22px}
+h1 em,h2 em{color:var(--gold)}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.text{color:var(--muted);max-width:460px;margin-bottom:34px}
+header{position:sticky;top:0;z-index:10;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:rgba(245,240,232,.94);border-bottom:1px solid var(--line)}
+.brand{font-size:29px}
+nav{display:flex;gap:32px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.button{display:inline-block;background:var(--ink);color:#fff9ee;border:1px solid var(--ink);padding:15px 26px;font-size:11px;letter-spacing:1.8px;text-transform:uppercase;transition:.25s}
+.button:hover{background:var(--gold);border-color:var(--gold)}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:calc(100svh - 76px)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:70px 5vw 70px 8vw}
+.hero-media{position:relative;min-height:560px;overflow:hidden;background:#1d1a17}
+.hero-media img{position:absolute;inset:0;object-position:center 30%}
+section{scroll-margin-top:76px}
+.center{text-align:center;padding:110px 8vw;background:var(--sand)}
+.center h2{max-width:780px;margin-inline:auto}
+.center .text{margin:0 auto}
+.collection{padding:110px 8vw;text-align:center}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:960px;margin:52px auto 0}
+.card{border:1px solid var(--line);padding:60px 40px;background:#fbf8f2;transition:transform .3s}
+.card:hover{transform:translateY(-6px)}
+.card h3{font-size:46px;margin-bottom:14px}
+.card p:last-child{color:var(--muted)}
+.card.dark{background:var(--ink);color:#fff9ee;border-color:var(--ink)}
+.card.dark .eyebrow{color:#d6b47f}
+.card.dark p:last-child{color:#ddd0bc}
+.bottle{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;background:var(--sand)}
+.bottle-img{height:600px}
+.bottle-copy{padding:60px 7vw}
+.words{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;border-block:1px solid var(--line);text-align:center}
+.words li{padding:34px 10px;font:italic 24px Georgia,serif}
+.words li+li{border-left:1px solid var(--line)}
+.finale{background:var(--ink);color:#fff9ee;text-align:center;padding:120px 8vw}
+.finale h2{max-width:800px;margin:0 auto 38px}
+.finale .button{background:#fff9ee;color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:34px 6vw;font-size:12px;color:var(--muted)}
+footer .brand{color:var(--ink)}
+@media(max-width:760px){
+ header{padding:0 5vw}.brand{font-size:24px}nav{gap:14px;font-size:10px;letter-spacing:1px}nav .optional{display:none}
+ .hero,.cards,.bottle{grid-template-columns:1fr}
+ .hero{min-height:auto}.hero-media{order:-1;min-height:65svh}
+ .hero-copy{padding:60px 8vw}
+ .center,.collection,.finale{padding:76px 8vw}
+ .bottle-img{height:400px}
+ .words{grid-template-columns:1fr 1fr}.words li:nth-child(3){border-left:0}.words li:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#accueil">Memory’s</a>
+  <nav aria-label="Navigation principale">
+    <a class="optional" href="#histoire">La maison</a>
+    <a href="#collection">Collection</a>
+    <a href="#flacon">Le flacon</a>
+  </nav>
+</header>
+
+<main id="accueil">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Parfums de souvenirs marocains</p>
+      <h1>Deux villes,<br>deux parfums,<br><em>une histoire.</em></h1>
+      <p class="text">Un parfum se porte. Un souvenir, lui, reste. Entrez dans l’univers de Memory’s et laissez une trace.</p>
+      <a class="button" href="#collection">Découvrir la collection</a>
+    </div>
+    <div class="hero-media">
+      <img src="ikrame.gif" alt="Coucher de soleil sur la mer">
+    </div>
+  </section>
+
+  <section class="center" id="histoire">
+    <p class="eyebrow">L’esprit Memory’s</p>
+    <h2>Il y a des instants qu’on voudrait garder près de soi.</h2>
+    <p class="text">Chaque senteur raconte une histoire. La nôtre est faite de souvenirs du Maroc.</p>
+  </section>
+
+  <section class="collection" id="collection">
+    <p class="eyebrow">La collection</p>
+    <h2>Une ville pour <em>chaque souvenir.</em></h2>
+    <div class="cards">
+      <article class="card">
+        <p class="eyebrow">Pour elle</p>
+        <h3>Tanger</h3>
+        <p>Douce et chaleureuse.</p>
+      </article>
+      <article class="card dark">
+        <p class="eyebrow">Pour lui</p>
+        <h3>Rabat</h3>
+        <p>Profond et élégant.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="bottle" id="flacon">
+    <div class="bottle-img"><img src="unnamed(2).webp" alt="Le flacon Memory’s dans une lumière chaude" loading="lazy"></div>
+    <div class="bottle-copy">
+      <p class="eyebrow">Le flacon</p>
+      <h2>Une silhouette qui se souvient.</h2>
+      <p class="text">Une arche sculptée dans le verre, des vagues à sa base, des reflets ambrés et un bouchon doré.</p>
+    </div>
+  </section>
+
+  <ul class="words">
+    <li>Souvenirs</li><li>Senteur</li><li>Histoire</li><li>Maroc</li>
+  </ul>
+
+  <section class="finale">
+    <p class="eyebrow">Memory’s</p>
+    <h2>Votre prochain souvenir <em>commence ici.</em></h2>
+    <a class="button" href="#collection">Choisir votre ville</a>
+  </section>
+</main>
+
+<footer>
+  <span class="brand">Memory’s</span>
+  <span>La fragrance des instants qui restent.</span>
+  <a href="#accueil">Retour en haut ↑</a>
+</footer>
+</body>
+</html>

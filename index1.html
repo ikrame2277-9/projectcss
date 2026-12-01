@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie - Mobile First</title>
+  <style>
+    /* ✍️ Mobile first : commencez par le petit écran */
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: sans-serif; background: #fff8f0; }
+
+    .entete {
+      display: flex;
+      flex-direction: column; /* mobile : empilé */
+      align-items: center;
+      gap: 6px;
+      padding: 12px 20px;
+      background: #3e2723;
+      color: white;
+    }
+    .entete h1 { margin: 0; font-size: 1.5rem; }
+    .entete nav a { color: white; margin: 0 8px; text-decoration: none; }
+
+    .galerie {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px;
+    }
+    .galerie figure {
+      flex: 1 1 100%; /* mobile : 1 colonne */
+      margin: 0;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .galerie figure img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .galerie figcaption {
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      background: #f3e5d0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #3e2723;
+      color: white;
+      margin-top: 10px;
+    }
+
+    /* Tablette : 2 colonnes */
+    @media (min-width: 480px) {
+      .entete { flex-direction: row; justify-content: space-between; }
+      .galerie figure { flex-basis: calc(50% - 6px); }
+    }
+    /* PC : 3 colonnes */
+    @media (min-width: 700px) {
+      .galerie figure { flex-basis: calc(33.333% - 8px); }
+    }
+  </style>
+</head>
+<body>
+
+<header class="entete">
+  <h1>Galerie</h1>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#">Photos</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<main class="galerie">
+  <figure><img src="https://picsum.photos/id/10/500/300" alt="paysage"><figcaption>Photo 1</figcaption></figure>
+  <figure><img src="https://picsum.photos/id/15/500/300" alt="paysage"><figcaption>Photo 2</figcaption></figure>
+  <figure><img src="https://picsum.photos/id/16/500/300" alt="paysage"><figcaption>Photo 3</figcaption></figure>
+  <figure><img src="https://picsum.photos/id/17/500/300" alt="paysage"><figcaption>Photo 4</figcaption></figure>
+  <figure><img src="https://picsum.photos/id/28/500/300" alt="paysage"><figcaption>Photo 5</figcaption></figure>
+  <figure><img src="https://picsum.photos/id/29/500/300" alt="paysage"><figcaption>Photo 6</figcaption></figure>
+</main>
+
+<footer>©️ 2026 Galerie</footer>
+
+</body>
+</html>

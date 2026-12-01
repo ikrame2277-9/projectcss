@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FITZONE - Fitness Club</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff7900;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff7900;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(90deg, #000, #222);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff7900;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ff7900;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-title span {
+    color: #ff7900;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #111;
+    color: white;
+    padding: 35px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-bottom: 5px solid #ff7900;
+}
+
+.card h3 {
+    color: #ff7900;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.about {
+    background: #f3f3f3;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.contact {
+    background: #111;
+    color: white;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background: #ff7900;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer span {
+    color: #ff7900;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FIT<span>ZONE</span></div>
+
+    <nav>
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>YOUR BODY<br>YOUR <span>POWER</span></h1>
+        <p>
+            Bienvenue chez FITZONE !
+            Découvrez un espace dédié au sport,
+            à l'énergie et au bien-être.
+        </p>
+        <a href="#programmes" class="btn">Découvrir nos programmes</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">À <span>PROPOS</span></h2>
+    <p>
+        FITZONE est votre espace fitness.
+        Notre objectif est de vous accompagner
+        dans votre parcours sportif avec motivation,
+        énergie et professionnalisme.
+    </p>
+</section>
+
+<section id="programmes">
+    <h2 class="section-title">NOS <span>PROGRAMMES</span></h2>
+
+    <div class="cards">
+        <div class="card">
+       … <h3>Musculation</h3>
+            <p>Des séances adaptées pour développer votre force.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cardio</h3>
+            <p>Des activités dynamiques pour améliorer votre endurance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Yoga</h3>
+            <p>Un moment de détente et d'équilibre.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fitness</h3>
+            <p>Des entraînements variés dans une ambiance motivante.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACTEZ-<span>NOUS</span></h2>
+
+    <form>
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <textarea placeholder="Votre message" rows="5"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 FIT<span>ZONE</span> - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
